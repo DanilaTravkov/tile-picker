@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --kiln-paper: #f6f0d9;
+  --kiln-ink: #111111;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--kiln-paper);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  color: var(--kiln-ink);
+  background-color: var(--kiln-paper);
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(51, 68, 99, 0.08) 0 1px, transparent 1px),
+    radial-gradient(circle at 88% 24%, rgba(194, 117, 80, 0.09) 0 1px, transparent 1px),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(226, 205, 153, 0.28));
+  background-size: 14px 14px, 18px 18px, auto;
+  font-family: "Bahnschrift Condensed", "Franklin Gothic Condensed", "Arial Narrow", Arial, sans-serif;
+  font-weight: 700;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+::selection {
+  color: #f6f0d9;
+  background: #344463;
+}
